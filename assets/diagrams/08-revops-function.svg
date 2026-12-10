@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 84" role="img" aria-labelledby="t" class="flow">
+<title id="t">RevOps function flow</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="head"/></marker></defs>
+<rect class="step" x="1" y="1" width="168" height="82" rx="10"/>
+<text text-anchor="middle"><tspan x="85.0" y="29.0">Spot the gap: no</tspan><tspan x="85.0" y="47.0">owner for pipeline</tspan><tspan x="85.0" y="65.0">visibility</tspan></text>
+<line class="arrow" x1="173" y1="42.0" x2="201" y2="42.0" marker-end="url(#head)"/>
+<rect class="step" x="205" y="1" width="168" height="82" rx="10"/>
+<text text-anchor="middle"><tspan x="289.0" y="38.0">Draft a charter</tspan><tspan x="289.0" y="56.0">and 90-day plan</tspan></text>
+<line class="arrow" x1="377" y1="42.0" x2="405" y2="42.0" marker-end="url(#head)"/>
+<rect class="step" x="409" y="1" width="168" height="82" rx="10"/>
+<text text-anchor="middle"><tspan x="493.0" y="38.0">Pitch to</tspan><tspan x="493.0" y="56.0">leadership</tspan></text>
+<line class="arrow" x1="581" y1="42.0" x2="609" y2="42.0" marker-end="url(#head)"/>
+<rect class="step" x="613" y="1" width="168" height="82" rx="10"/>
+<text text-anchor="middle"><tspan x="697.0" y="47.0">Role advertised</tspan></text>
+<line class="arrow" x1="785" y1="42.0" x2="813" y2="42.0" marker-end="url(#head)"/>
+<rect class="step" x="817" y="1" width="168" height="82" rx="10"/>
+<text text-anchor="middle"><tspan x="901.0" y="38.0">Function created,</tspan><tspan x="901.0" y="56.0">manager hired</tspan></text>
+<style>.step{fill:#f6f7f9;stroke:#c9ced6}text{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1d232b}.arrow{stroke:#8a93a0;stroke-width:1.5}.head{fill:#8a93a0}</style>
+</svg>
