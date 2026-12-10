@@ -4,7 +4,7 @@ layout: default
 
 # Kai Marinko
 
-<p class="lede">I'm a customer success manager at a B2B healthtech SaaS who builds the systems my team runs on, and I measure what each one changes.</p>
+<p class="lede">I'm a customer success manager at a B2B healthtech SaaS. I wrote the foundations for how our customer experience team uses AI, and I build the systems my team runs on, measuring what each one changes.</p>
 
 <div class="results">
   <div><strong>15x</strong><span class="what">faster churn call prep</span> <span class="label estimate">Estimate</span></div>

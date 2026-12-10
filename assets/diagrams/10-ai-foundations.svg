@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 102" role="img" aria-labelledby="t" class="flow">
+<title id="t">Team AI foundations</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="head"/></marker></defs>
+<rect class="step" x="1" y="1" width="168" height="100" rx="10"/>
+<text text-anchor="middle"><tspan x="85.0" y="29.0">Write the</tspan><tspan x="85.0" y="47.0">foundations:</tspan><tspan x="85.0" y="65.0">prompt or skill,</tspan><tspan x="85.0" y="83.0">verify everything</tspan></text>
+<line class="arrow" x1="173" y1="51.0" x2="201" y2="51.0" marker-end="url(#head)"/>
+<rect class="step" x="205" y="1" width="168" height="100" rx="10"/>
+<text text-anchor="middle"><tspan x="289.0" y="38.0">Set-up guide:</tspan><tspan x="289.0" y="56.0">install, connect</tspan><tspan x="289.0" y="74.0">data, team skills</tspan></text>
+<line class="arrow" x1="377" y1="51.0" x2="405" y2="51.0" marker-end="url(#head)"/>
+<rect class="step" x="409" y="1" width="168" height="100" rx="10"/>
+<text text-anchor="middle"><tspan x="493.0" y="29.0">In-person</tspan><tspan x="493.0" y="47.0">workshop: build a</tspan><tspan x="493.0" y="65.0">skill for a real</tspan><tspan x="493.0" y="83.0">task</tspan></text>
+<line class="arrow" x1="581" y1="51.0" x2="609" y2="51.0" marker-end="url(#head)"/>
+<rect class="step" x="613" y="1" width="168" height="100" rx="10"/>
+<text text-anchor="middle"><tspan x="697.0" y="47.0">Homework, then</tspan><tspan x="697.0" y="65.0">pairing at standup</tspan></text>
+<line class="arrow" x1="785" y1="51.0" x2="813" y2="51.0" marker-end="url(#head)"/>
+<rect class="step" x="817" y="1" width="168" height="100" rx="10"/>
+<text text-anchor="middle"><tspan x="901.0" y="38.0">Team builds,</tspan><tspan x="901.0" y="56.0">shares and adapts</tspan><tspan x="901.0" y="74.0">skills</tspan></text>
+<style>.step{fill:#f6f7f9;stroke:#c9ced6}text{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1d232b}.arrow{stroke:#8a93a0;stroke-width:1.5}.head{fill:#8a93a0}</style>
+</svg>
