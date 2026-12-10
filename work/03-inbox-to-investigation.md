@@ -22,6 +22,8 @@ A daily triage skill and three investigators it hands work to.
 
 All four are read-only. None of them send, draft into my mailbox or label anything. I decide what goes out.
 
+The team uses them too. I shared the skill files, and each teammate had their own Claude adapt them to their setup, which is a good test of whether a tool is written clearly enough to travel.
+
 ## How it works
 
 ![Inbox to investigation flow](/assets/diagrams/03-inbox-to-investigation.svg)

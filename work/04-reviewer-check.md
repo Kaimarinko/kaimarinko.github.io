@@ -27,11 +27,12 @@ Calibration was the real work. The generic reviewer's 7 to 9 flags became the th
 
 - 149 real feedback instances distilled into one judgment profile <span class="label measured">Measured</span>
 - Generic AI review: 7 to 9 flags a draft. My team lead: 1 to 3. The profile is tuned to the second <span class="label measured">Measured</span>
+- My team lead reviewed the principles and validated them as a fair picture of how they judge a draft
 - The team uses it, and fewer enterprise drafts need a manager's sign-off before they go out <span class="label estimate">Estimate</span>
 
 ## What I'd do next
 
-Sit down with my team lead for ten minutes and go through the principles list together. It's built from their feedback but they haven't validated it yet, and that's the obvious gap. After that, top up the evidence every quarter so the profile doesn't drift.
+Top up the evidence every quarter and run the validation with my team lead again, so the profile keeps up as their judgment and our accounts change. A profile that quietly drifts out of date is worse than none, because people keep trusting it.
 
 ## Proof
 
