@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="case-study">
+  <p class="eyebrow"><a href="{{ '/' | relative_url }}">Case studies</a> · {{ site.data.themes[page.theme] }}</p>
+  <h1>{{ page.title }}</h1>
+  <p class="summary">{{ page.summary }}</p>
+  {% if page.adopted == true %}<p><span class="badge">Adopted by the whole team (6 people)</span></p>{% endif %}
+  {{ content }}
+</article>

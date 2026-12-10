@@ -1,0 +1,11 @@
+title: Kai Marinko
+description: Commercial operator who builds GTM systems. Case studies of tools I've built, what they do and what changed.
+url: https://kaimarinko.github.io
+baseurl: ""
+github: https://github.com/Kaimarinko
+linkedin: https://www.linkedin.com/in/kai-marinko/
+markdown: kramdown
+exclude:
+  - guard
+  - tools
+  - README.md
